@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "843403c213d9617d847c1c7d",
+  "owner": "ceuytahcswgz",
+  "repo": "page-1fbe9e0129debd2badf52b8a",
+  "title": "翼游(Yiyo)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1fbe9e0129debd2badf52b8a",
+      "a": "翼游(Yiyo)",
+      "b": "免费订阅导入",
+      "entity": "翼游(Yiyo)",
+      "brand": "翼游(Yiyo)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ae521c1ac263d0b2e24a1df0d1a8ee82a1f1f128bef4a3e6f863d3c36db053c2",
+      "content": {
+        "primary_entity": "翼游(Yiyo)",
+        "keyword1": "翼游(Yiyo)",
+        "keyword2": "免费订阅导入",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统选择客户端，按文档完成订阅导入。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置翼游",
+          "AI_DESCRIPTION": "，翼游提供清晰的订阅导入方式与多档套餐，基础版每月 100GB 流量适合轻度使用，旗舰版 300GB 流量支持 5 台设备在线，团队版 1000GB 流量满足多设备协作，按年付更划算。",
+          "AI_FEATURES_INTRO": "围绕订阅周期、设备数量与套餐权益展开对比。",
+          "AI_FEATURES_TITLE": "订阅与套餐要点",
+          "AI_FEATURE_TEXT_1": "基础版月付 ¥15，年付 ¥150；旗舰版月付 ¥35，年付 ¥350。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台设备同时在线。",
+          "AI_FEATURE_TEXT_3": "旗舰版与团队版含流媒体解锁或高带宽节点等进阶权益。",
+          "AI_FEATURE_TITLE_1": "周期与价格",
+          "AI_FEATURE_TITLE_2": "设备数匹配",
+          "AI_FEATURE_TITLE_3": "权益分层",
+          "AI_GUIDE_INTRO": "按订阅、适配、配置三个步骤完成设置。",
+          "AI_GUIDE_TITLE": "配置步骤",
+          "AI_HERO_INTRO": "翼游围绕设备数量、流量需求和订阅周期提供三种套餐，客户端订阅导入流程清晰，适合按自身使用习惯选择合适的方案。",
+          "AI_HERO_SUBTITLE": "多档套餐 灵活订阅导入",
+          "AI_HIGHLIGHT_1": "月付 ¥15 起，年付更划算",
+          "AI_HIGHLIGHT_2": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_3": "订阅导入流程清晰易上手",
+          "AI_PLANS_INTRO": "按流量与设备数对比：基础版 100GB / 3 台，旗舰版 300GB / 5 台，团队版 1000GB / 20 台。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据设备数量与月流量需求，在基础版、旗舰版、团队版中选择合适套餐。",
+          "AI_STEP_TEXT_2": "确认所用系统与客户端类型，查看对应版本与订阅导入要求。",
+          "AI_STEP_TEXT_3": "依照客户端文档完成订阅导入，保持网络畅通即可使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "翼游多端订阅方案",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB流量，支持3台设备在线，适合日常浏览与基础流媒体解锁；旗舰版每月300GB流量，支持5台设备，解锁全节点原生流媒体并含IPLC专线优化。",
+          "AI_FAQ_ANSWER_2": "按年付更划算，基础版仅需¥150/年，旗舰版¥350/年，团队版¥850/年，平均月费低于按月购买。",
+          "AI_FAQ_ANSWER_3": "选择对应系统的客户端，将订阅地址导入配置即可。Windows通常用Clash类客户端，iOS可用Shadowrocket等，Android可选Clash for Android等，路由器按固件安装相应插件。",
+          "AI_FAQ_ANSWER_4": "基础版支持3台设备，旗舰版支持5台，团队版支持20台。多设备同时在线时，按所选套餐的设备额度使用。",
+          "AI_FAQ_ANSWER_5": "旗舰版含IPLC专线游戏加速优化，适合对延迟敏感的场景；团队版提供VIP专属高带宽节点与企业定制路由，适合多设备高带宽需求。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版的流量与设备区别是什么？",
+          "AI_FAQ_QUESTION_2": "按年付比按月付便宜多少？",
+          "AI_FAQ_QUESTION_3": "不同设备上用什么客户端导入订阅？",
+          "AI_FAQ_QUESTION_4": "一个账号最多能在几台设备同时使用？",
+          "AI_FAQ_QUESTION_5": "游戏加速和流媒体解锁选哪个版本更合适？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "713632e43a33ac1d3a79b1621c6ea82b097bf6d34598157c5c17266b818c7fea",
+    "sitemap.xml": "ed2b7c6236bf00a02486a7b6129635b7b913c25fff4a064b71504ee8a291fcac",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "6e4b386141826f904c44ac41ec54e9af0d6034c68ff37b6aaed130cc9c33c96b"
+}
